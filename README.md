@@ -2,6 +2,16 @@
 
 Next.js + Capacitor dashboard for Eight Telecom accounts. View account details, plan info, and usage history on mobile devices. PWA-ready with an Android APK build.
 
+## Screenshots
+<p align="center">
+<img src="https://github.com/user-attachments/assets/ec28454a-3e67-4964-8520-445a86302096" width="24%"/>
+<img src="https://github.com/user-attachments/assets/d075e9d9-240c-4ce2-a706-13b432995ee1" width="24%"/>
+<img src="https://github.com/user-attachments/assets/0cf399a4-5652-4a6e-9d8d-22c5702f203b" width="24%"/>
+<img src="https://github.com/user-attachments/assets/8977d7c9-a92b-4621-bc08-a7e9a4eb2ee2" width="24%"/>
+</p>
+
+
+
 ## Features
 
 - OTP login and session storage
