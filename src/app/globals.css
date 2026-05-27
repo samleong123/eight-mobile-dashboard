@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-google-blue: #1a73e8;
+  --color-google-blue-hover: #1557b0;
+  --color-google-red: #ea4335;
+  --color-google-yellow: #fbbc05;
+  --color-google-green: #34a853;
+  --color-google-gray-bg: #f8f9fa;
+  --color-google-gray-border: #dadce0;
+  --color-google-dark-bg: #202124;
+  --color-google-dark-card: #2d2e30;
+  --color-google-dark-border: #3c4043;
+}
+
+@layer utilities {
+  .tab-content {
+    display: none;
+  }
+  .tab-content.active {
+    display: block;
+  }
+}
